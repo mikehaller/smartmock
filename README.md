@@ -1,10 +1,6 @@
 > **Archive notice:** This project is an archive of experiments from 20+ years
 > ago. It is not a mature project, is not maintained, and is provided as-is
 > for historical reference.
->
-> **Legal notice:** This project is **not legally cleared for open-sourcing**.
-> Any license file in this repository is historical and does not grant rights
-> of reuse.
 
 # SmartMock
 
