@@ -4,6 +4,8 @@
 
 # SmartMock
 
+[![Build](https://github.com/mikehaller/smartmock/actions/workflows/build.yml/badge.svg)](https://github.com/mikehaller/smartmock/actions/workflows/build.yml)
+
 A Java mock library similar to EasyMock or JMock, with additional
 functionality for supporting developers. The **predecessor** to
 [GenMock](https://github.com/mikehaller/genmock).
@@ -55,8 +57,12 @@ implementation with `IMockBehaviour` hooks and Maven CI.
 Requires Java 17+ and Maven:
 
 ```sh
-mvn package
+mvn package   # build
+mvn verify    # build + tests (what CI runs)
 ```
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for development and pull request
+guidelines, and [SECURITY.md](SECURITY.md) for vulnerability reporting.
 
 ## License
 
